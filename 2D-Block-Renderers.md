@@ -2,7 +2,7 @@
 
 2D block renderers display information on the currently hovered block. This will stack as many as are applicable for the current settings.
 
-## List of 2d block renderers
+## List of 2d block renderers (List not complete)
 
 | Name | Info |
 |-----|-----|
