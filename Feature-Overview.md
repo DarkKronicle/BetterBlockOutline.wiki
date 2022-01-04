@@ -6,6 +6,6 @@ Block outline comes with a couple features prebuilt into it. The color ones are:
 
 Block information is a powerful way to see debug information on whatever block you are currently focused on. View hopper direction, block direction, power info, noteblock note, and loads more.
 
-# Hotkeys
+## Hotkeys
 
 Every block information renderer comes with a customizable hotkey to toggle it on or off. Other hotkeys include toggling on the entire mod, turning all block information off, and more.
